@@ -1,0 +1,27 @@
+{
+  "name": "termusic",
+  "version": "0.1.0",
+  "description": "A command-driven terminal music player",
+  "type": "module",
+  "bin": {
+    "termusic": "./dist/cli/main.js"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    ".env.example"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
